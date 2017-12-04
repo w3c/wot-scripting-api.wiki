@@ -35,8 +35,8 @@ JSON schema used to have an attribute "format" to indicate this case (e.g., `{ty
     * Stop sensor.
      
 # Analysis for WoT
-    * Data flow, sampling/reading frequency etc are part of the Thing model and should not be explicitly exposed in WoT Scripting API. However, the model should reflect these, i.e. in ExposedThing API developers need to be able to specify these as generic Thing properties.
-    * Start/stop already covered in WoT Scripting.
-    * Constructor vs factory discussion. 
-        ** ConsumedThing objects are always made in factory.
-        ** ExposedThing objects could be constructed, then registered. Now we have a factory method.
+* Data flow, sampling/reading frequency etc are part of the Thing model and should not be explicitly exposed in WoT Scripting API. However, the model should reflect these, i.e. in ExposedThing API developers need to be able to specify these as generic Thing properties.
+* Start/stop already covered in WoT Scripting.
+* Constructor vs factory discussion. 
+    ** ConsumedThing objects are always made in factory.
+    ** ExposedThing objects could be constructed, then registered. Now we have a factory method.
