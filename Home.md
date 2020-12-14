@@ -1,1 +1,1 @@
-Welcome to the wot-scripting-api wiki!
+We are not using the GitHub wiki. Instead the [W3C wiki](https://www.w3.org/WoT/IG/wiki/WG_WoT_Scripting_API_WebConf) is used.
